@@ -1,0 +1,76 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 90%; /* Using E6E6E6 as primary background */
+    --foreground: 0 0% 0%; /* Black text */
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 0%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 0%;
+
+    --primary: 181 100% 40%; /* #00c6cf - cyan */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 154 46% 66%; /* #7fd1ae - green */
+    --secondary-foreground: 0 0% 0%;
+
+    --muted: 0 0% 90%;
+    --muted-foreground: 0 0% 40%;
+
+    --accent: 0 0% 90%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 80%;
+    --input: 0 0% 80%;
+    --ring: 181 100% 40%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-poppins font-semibold;
+  }
+}
+
+@layer components {
+  .hero-gradient {
+    background: linear-gradient(90deg, rgba(127,209,174,0.1) 0%, rgba(0,198,207,0.1) 100%);
+  }
+  
+  .section-padding {
+    @apply py-16 px-4 md:px-6 lg:px-8;
+  }
+  
+  .service-card {
+    @apply bg-white rounded-lg shadow-md hover:shadow-lg transition-all duration-300 p-6 border border-border;
+  }
+  
+  .service-card:hover {
+    @apply border-clean-cyan;
+  }
+
+  .service-icon {
+    @apply text-clean-cyan mb-4 h-12 w-12;
+  }
+}
